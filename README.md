@@ -40,6 +40,7 @@ Sync is one-way, from Booksitout to Obsidian. Anything you write below the `%% b
 - **Account:** a Booksitout account and an API token are required.
 - **Network use:** the plugin only contacts `https://api.booksitout.com`, to read your library. It sends your API token and the note language, and nothing from your vault. Cover images in the notes are loaded from the sites that host them.
 - **Token storage:** the token is kept in Obsidian's secret storage on each device, not in the vault.
+- **Server-side data:** Booksitout records when each API token was last used, and logs failed requests (path, IP address, app version). See the [privacy policy](https://booksitout.com/en/privacy/2027-01-04).
 
 ## 직접 설치
 
