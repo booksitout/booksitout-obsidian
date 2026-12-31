@@ -1,0 +1,10 @@
+{
+	"id": "booksitout",
+	"name": "Booksitout",
+	"version": "1.0.0",
+	"minAppVersion": "1.11.4",
+	"description": "Sync your Booksitout library, reviews and reading notes into your vault automatically.",
+	"author": "Booksitout",
+	"authorUrl": "https://booksitout.com",
+	"isDesktopOnly": false
+}
