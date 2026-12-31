@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/booksitout/booksitout-obsidian/main/logo.png" alt="Booksitout logo" width="96">
+
 # Booksitout for Obsidian
 
 [책잇아웃(Booksitout)](https://booksitout.com) 서재를 Obsidian 노트로 자동 동기화하는 plugin. 책 1권이 노트 1개가 되고 상태, 별점, 날짜, 리뷰, 메모가 담겨요.
